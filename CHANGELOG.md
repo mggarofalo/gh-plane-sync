@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.0.1](https://github.com/mggarofalo/gh-plane-sync/compare/v1.0.0...v1.0.1) (2026-12-31)
+
+
+### Bug Fixes
+
+* **deps:** update module modernc.org/sqlite to v1.64.0 ([#18](https://github.com/mggarofalo/gh-plane-sync/issues/18)) ([7cabb8a](https://github.com/mggarofalo/gh-plane-sync/commit/7cabb8ab51f166881d205720a206dca4175b84bf))
+
 ## 1.0.0 (2026-03-17)
 
 
