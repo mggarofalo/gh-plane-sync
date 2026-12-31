@@ -14,7 +14,7 @@ RUN CGO_ENABLED=0 go build \
     -ldflags "-s -w -X main.version=${VERSION} -X main.commit=${COMMIT}" \
     -o /gh-plane-sync ./cmd/gh-plane-sync
 
-FROM alpine:3.21
+FROM alpine:3.25
 
 LABEL org.opencontainers.image.title="gh-plane-sync" \
       org.opencontainers.image.description="Two-way sync bridge between GitHub Issues and Plane work items" \
